@@ -20,7 +20,7 @@ void work() {
 
 If the increments could be performed without interference, the final counter would be `200000`. In practice, concurrent updates can overwrite one another, so the displayed result may be lower.
 
-In C++, unsynchronized concurrent reads and writes to a non-atomic variable constitute a data race, which the language defines as an undefined behavior. Consequently, there is no guarantee of any particular final value or output.
+In C++, unsynchronized concurrent reads and writes to a non-atomic variable constitute a data race, which the language defines as undefined behavior. Consequently, there is no guarantee of any particular final value or output.
 
 ## 📂 Repository Structure
 
@@ -81,7 +81,7 @@ Run the instrumented executable:
 ./race-tsan
 ```
 
-When running the program, TSan will print a report if it finds a data race, in this case  involving `counter`. Here is an example of a compacted report (the exact report and exit status can vary by toolchain and platforn):
+When running the program, TSan will print a report if it finds a data race, in this case  involving `counter`. Here is an example of a compacted report (the exact report and exit status can vary by toolchain and platform):
 
 ```plain
 ==================
