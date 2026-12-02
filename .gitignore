@@ -37,6 +37,8 @@
 *.exe
 *.out
 *.app
+race
+race-tsan
 
 # Build directories
 [Bb]uild/
