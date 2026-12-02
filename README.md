@@ -65,7 +65,7 @@ execution time = 0.558792 milliseconds
 
 This is only an illustrative example. Because the program has a data race, the counter is not guaranteed to be less than 200,000 or to have any specific value.
 
-## Detecting Data Races with ThreadSanitizer
+## 🔍 Detecting Data Races with ThreadSanitizer
 
 **[ThreadSanitizer (TSan)](https://github.com/google/sanitizers/wiki/ThreadSanitizerCppManual)** is a runtime detector that can report unsynchronized memory accesses while the program runs.
 
